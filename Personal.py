@@ -1,5 +1,5 @@
-# MÓDULO 3: GESTIÓN DE PERSONAL - BOTICAS MIFARMA
-
+# MÓDULO 3: GESTIÓN DE PERSONAL - BOTICAS MIFARMAhttps://github.com/sergiocuro28-01-cell/Sistema-Integrado-Mifarma-TB2/blob/main/Personal.py
+# Responsable: Sergio Junior Curo Garcia
 
 # Listas del personal (se conservan mientras el sistema está abierto)
 codigos_personal = ["EMP-001", "EMP-002", "EMP-003"]
