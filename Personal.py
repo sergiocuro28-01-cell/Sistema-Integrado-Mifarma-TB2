@@ -1,4 +1,4 @@
-# MÓDULO 3: GESTIÓN DE PERSONAL - BOTICAS MIFARMAhttps://github.com/sergiocuro28-01-cell/Sistema-Integrado-Mifarma-TB2/blob/main/Personal.py
+# MÓDULO 3: GESTIÓN DE PERSONAL 
 # Responsable: Sergio Junior Curo Garcia 
 
 # Listas del personal (se conservan mientras el sistema está abierto)
